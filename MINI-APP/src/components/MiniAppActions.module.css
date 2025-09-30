@@ -1,0 +1,68 @@
+.row {
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+  flex-direction: column;
+}
+
+.primary {
+  padding: 16px 18px;
+  border-radius: 12px;
+  background: #5b9cff;
+  color: #000;
+  font-weight: 700;
+  font-size: 18px;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+}
+
+.secondary {
+  padding: 16px 18px;
+  border-radius: 12px;
+  background: #ffffff;
+  color: #111111;
+  font-weight: 700;
+  font-size: 18px;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+}
+
+.info {
+  margin-top: 24px;
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.msg {
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+.success {
+  color: #33d17a;
+}
+
+.error {
+  color: #ff5c5c;
+}
+
+.muted {
+  color: #aaaaaa;
+}
+
+.row :disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media (min-width: 640px) {
+  .row {
+    flex-direction: row;
+  }
+  .primary,
+  .secondary {
+    width: auto;
+  }
+}

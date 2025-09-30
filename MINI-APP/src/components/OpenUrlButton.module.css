@@ -1,0 +1,29 @@
+.btn {
+  padding: 14px 18px;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 18px;
+  border: none;
+  cursor: pointer;
+}
+
+.primary {
+  background: #5b9cff;
+  color: #000;
+}
+
+.secondary {
+  background: #ffffff;
+  color: #111111;
+}
+
+.link {
+  background: transparent;
+  color: #5b9cff;
+  text-decoration: underline;
+}
+
+.fullWidth {
+  width: 100%;
+}
+
